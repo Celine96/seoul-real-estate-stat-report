@@ -1,0 +1,39 @@
+# 환경변수 (API 키 포함)
+.env
+*.env
+
+# 캐시 데이터 (재생성 가능)
+data/cache/
+data/manual/
+
+# 출력 파일 (생성된 리포트)
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# 로그
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code
+.claude/
